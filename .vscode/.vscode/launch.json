@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Harsha/Desktop/AIML/.vscode/github",
-      "program": "c:/Users/Harsha/Desktop/AIML/.vscode/github/build/Debug/outDebug",
+      "cwd": "c:/Users/Harsha/Desktop/AIML/.vscode",
+      "program": "c:/Users/Harsha/Desktop/AIML/.vscode/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
